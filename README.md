@@ -49,18 +49,11 @@
 
 ## 🚀 How to Use (Customer Guide)
 
-### 1️⃣ Step 1: Activate Your License
-When you open **SCIT-BOSS Locker** for the first time, you will see the **License Activation** screen.
-1. Click **"📋 Copy Machine ID"**.
-2. Send this ID to the Admin via **WhatsApp**.
-3. Receive your **1-Line License Key**.
-4. Paste the key and click **"🔓 Activate License"**.
-
-### 2️⃣ Step 2: Create Master Password
+### Step 2: Create Master Password
 Immediately after activation, you will be asked to create a **Master Password**.
 - **⚠️ Important:** A **Recovery Key** will be generated automatically. **Save it!** This is the ONLY way to reset your password if you forget it.
 
-### 3️⃣ Step 3: Lock Your Files
+### Step 3: Lock Your Files
 - Use the **Lock Files** or **Lock Folder** buttons.
 - Your original files will be encrypted and **moved to a secure vault** (hidden from Windows Explorer).
 - To unlock, go to **Locked Items** → Right-click the file → **Unlock**.
